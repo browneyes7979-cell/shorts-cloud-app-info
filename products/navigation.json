@@ -108,6 +108,12 @@
       "number": 18,
       "photo_path": "images/08e8753b13630bf86374fa49482e0944fbb99174e53c79b7a1ac444102dc9a18.jpg",
       "photo_sha256": "08e8753b13630bf86374fa49482e0944fbb99174e53c79b7a1ac444102dc9a18"
+    },
+    {
+      "code": "CP-1541104559-2249520008-70246910450",
+      "number": 19,
+      "photo_path": "images/0e986d73d0a1440c69c46a8b8d09df599756c63602647c7dddcdbb20608519eb.jpg",
+      "photo_sha256": "0e986d73d0a1440c69c46a8b8d09df599756c63602647c7dddcdbb20608519eb"
     }
   ]
 }
